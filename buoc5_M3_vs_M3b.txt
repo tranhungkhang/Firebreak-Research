@@ -1,0 +1,18 @@
+
+=== Ngưỡng 0.10 ===
+  S đồng DT (lớn hơn là tốt)           M3 = 0.460 | M3b = 0.481 | M3b − M3 = +0.021 | M3b tốt hơn ở 64/100 seed | p = 9.9e-04
+  S thô (lớn hơn là tốt)               M3 = 0.279 | M3b = 0.390 | M3b − M3 = +0.111 | M3b tốt hơn ở 97/100 seed | p = 1.1e-17
+  |sai số diện tích thô| (nhỏ là tốt)  M3 = 2.960 | M3b = 0.958 | M3b − M3 = -2.001 | M3b tốt hơn ở 100/100 seed | p = 3.9e-18
+  Số lần lửa tắt trước khi đạt diện tích thật: M3 0/100, M3b 0/100
+
+=== Ngưỡng 0.20 ===
+  S đồng DT (lớn hơn là tốt)           M3 = 0.415 | M3b = 0.431 | M3b − M3 = +0.016 | M3b tốt hơn ở 60/100 seed | p = 3.5e-03
+  S thô (lớn hơn là tốt)               M3 = 0.238 | M3b = 0.345 | M3b − M3 = +0.107 | M3b tốt hơn ở 97/100 seed | p = 9.0e-18
+  |sai số diện tích thô| (nhỏ là tốt)  M3 = 3.932 | M3b = 1.439 | M3b − M3 = -2.492 | M3b tốt hơn ở 100/100 seed | p = 3.9e-18
+  Số lần lửa tắt trước khi đạt diện tích thật: M3 0/100, M3b 0/100
+
+=== Ngưỡng 0.27 ===
+  S đồng DT (lớn hơn là tốt)           M3 = 0.400 | M3b = 0.408 | M3b − M3 = +0.008 | M3b tốt hơn ở 56/100 seed | p = 1.1e-01
+  S thô (lớn hơn là tốt)               M3 = 0.217 | M3b = 0.320 | M3b − M3 = +0.103 | M3b tốt hơn ở 97/100 seed | p = 9.3e-18
+  |sai số diện tích thô| (nhỏ là tốt)  M3 = 4.498 | M3b = 1.719 | M3b − M3 = -2.779 | M3b tốt hơn ở 100/100 seed | p = 3.9e-18
+  Số lần lửa tắt trước khi đạt diện tích thật: M3 0/100, M3b 0/100

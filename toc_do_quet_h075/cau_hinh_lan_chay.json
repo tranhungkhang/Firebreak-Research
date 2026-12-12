@@ -1,0 +1,166 @@
+{
+  "file_module": "C:\\Users\\Khang.TranHung\\Downloads\\firebreak_hardened_r1_release\\research\\1_MODULE.py",
+  "file_env": "C:\\Users\\Khang.TranHung\\Downloads\\firebreak_hardened_r1_release\\research\\env_hoang_lien.npz",
+  "file_thoi_tiet": "C:\\Users\\Khang.TranHung\\Downloads\\firebreak_hardened_r1_release\\research\\thoi_tiet_hoang_lien.csv",
+  "file_vung_chay": "C:\\Users\\Khang.TranHung\\Downloads\\firebreak_hardened_r1_release\\research\\vung_chay_luoi.npz",
+  "t0": "2024-02-19 12:53",
+  "t_ket_thuc": "2024-02-22 01:34",
+  "ban_kinh": 3,
+  "p_base": 0.24,
+  "gio_toi_da": 120.0,
+  "lat_pc": 22.24626,
+  "lon_pc": 103.87037,
+  "mo_hinh_ca": {
+    "M0b": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0
+    },
+    "M1": {
+      "k_wind": 0.085,
+      "k_wind_up": 0.25,
+      "k_slope": 0.035
+    },
+    "M2b": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585
+    },
+    "M2bc_p012": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.12
+    },
+    "M2bc_p015": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.15
+    },
+    "M2bc_p018": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.18
+    },
+    "M2bc_p021": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.21
+    },
+    "M2bc_p024": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.24
+    },
+    "M2bc_p027": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.27
+    },
+    "M2bc_p030": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.3
+    },
+    "M2bc_p034": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.34
+    },
+    "M2bc_p038": {
+      "k_wind": 0.0,
+      "k_wind_up": 0.0,
+      "k_slope": 0.0585,
+      "c1": 0.045,
+      "p_base": 0.38
+    }
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "burn_duration": 3,
+  "nguong": [
+    "010",
+    "020",
+    "027"
+  ],
+  "nguong_chinh": "010",
+  "o_phat_chay": [
+    247,
+    253
+  ],
+  "buoc_so_tho": 122,
+  "gio_so_tho": 61.0,
+  "buoc_toi_da": 240,
+  "sha256": {
+    "file_module": "ee56517a99dc",
+    "file_env": "b5127d43e37f",
+    "file_thoi_tiet": "c1b075924b39",
+    "file_vung_chay": "87089629d2f2"
+  },
+  "python": "3.12.7",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "may": "Windows-11-10.0.26300-SP0",
+  "tong_thoi_gian_giay": 138.1,
+  "giay_moi_lan_tb": 2.23,
+  "so_lan_tat_som": 43,
+  "n_du_cho_nua_ktc95_sorensen_0_01": {
+    "M0b_dong_dien_tich": null,
+    "M0b_tho": 8,
+    "M1_dong_dien_tich": null,
+    "M1_tho": null,
+    "M2b_dong_dien_tich": null,
+    "M2b_tho": null,
+    "M2bc_p012_tho": null,
+    "M2bc_p015_tho": null,
+    "M2bc_p018_dong_dien_tich": null,
+    "M2bc_p018_tho": null,
+    "M2bc_p021_dong_dien_tich": null,
+    "M2bc_p021_tho": null,
+    "M2bc_p024_dong_dien_tich": null,
+    "M2bc_p024_tho": null,
+    "M2bc_p027_dong_dien_tich": 17,
+    "M2bc_p027_tho": null,
+    "M2bc_p030_dong_dien_tich": 17,
+    "M2bc_p030_tho": 7,
+    "M2bc_p034_dong_dien_tich": 11,
+    "M2bc_p034_tho": 2,
+    "M2bc_p038_dong_dien_tich": 12,
+    "M2bc_p038_tho": 4
+  }
+}

@@ -1,0 +1,4 @@
+﻿Mô hình,Diện tích (ha) (thô),Sørensen (thô),Jaccard (thô),Kappa (thô),Diện tích (ha) (đồng DT),Sørensen (đồng DT),Jaccard (đồng DT),Kappa (đồng DT),Giờ đạt DT thật,"Lệch hướng tâm (độ, đồng DT)",SS Sørensen vs M0a (đồng DT),SS Sørensen vs M0b (đồng DT),Số lần chạy
+M0a,không áp dụng,không áp dụng,không áp dụng,không áp dụng,203.5,0.389,0.242,0.298,không áp dụng,không áp dụng,,,1
+M0b,1137.9 ± 59.0,0.231 ± 0.010,0.131 ± 0.006,0.073 ± 0.015,208.8 ± 3.3,0.355 ± 0.024,0.216 ± 0.018,0.257 ± 0.027,26.2 ± 0.9,-47.8 ± 62.9,-0.057 ± 0.039,,100
+M1,630.0 ± 89.3,0.175 ± 0.034,0.096 ± 0.021,0.086 ± 0.043,207.1 ± 2.3,0.270 ± 0.032,0.156 ± 0.021,0.161 ± 0.036,31.0 ± 4.2,-100.5 ± 19.3,-0.195 ± 0.052,-0.131 ± 0.049,100
